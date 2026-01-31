@@ -1,0 +1,48 @@
+.header.target{
+    margin-top: 70px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.header.target img{
+    width: 100%;
+    height: 60vh;
+    min-height: 400px;
+    object-fit: cover;
+    object-position: center 32%;
+    display: block;
+}
+
+
+
+.header.target h1,
+.header.target h3{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    text-align: center;
+    width: 100%;
+    margin: 0;
+    padding: 0 20px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.header.target h1{
+    top: 40%;
+    font-family: 'Pacifico', cursive;
+    font-size: 4rem;
+    line-height: 1.2;
+}
+
+.header.target h3{
+    top: 55%;
+    font-family: 'Satisfy', cursive;
+    font-size: 2.5rem;
+    font-weight: 300;
+}
+
+
+
+

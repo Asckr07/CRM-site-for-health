@@ -1,0 +1,153 @@
+.about-section {
+    padding: 50px 20px;
+    background-color: #e6f0fa;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px; /* Doktorlar arasında daha fazla boşluk */
+}
+
+.about-text, .about-image {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 2em;
+    color: #1a2a44;
+    margin-bottom: 10px;
+}
+
+.about-text p {
+    font-size: 1em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.rating {
+    margin: 10px 0;
+}
+
+.rating i {
+    color: #ffd700;
+    margin-right: 5px;
+}
+
+.reviews {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.appointment-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1a2a44;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.appointment-btn:hover {
+    background-color: #2d4060;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.stats-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    text-align: center;
+    margin-bottom: 60px; /* İstatistikler ile diğer doktorlar arasında boşluk */
+}
+
+.stat-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.stat-number {
+    font-size: 1.5em;
+    color: #1a2a44;
+    display: block;
+}
+
+.stat-text {
+    font-size: 0.9em;
+    color: #666;
+}
+
+.footer {
+    background-color: #1a2a44;
+    color: white;
+    padding: 40px 20px;
+}
+
+.footer .wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.footer-section h3 {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.newsletter-input {
+    display: flex;
+    gap: 10px;
+}
+
+.newsletter-input input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    flex: 1;
+}
+
+.newsletter-input button {
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #1a2a44;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.newsletter-input button:hover {
+    background-color: #e0e0e0;
+}

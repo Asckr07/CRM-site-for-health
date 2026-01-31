@@ -1,0 +1,303 @@
+.topbar {
+    width: 100%;
+    background-color: #1a2a44;
+    color: #fff;
+    padding: 10px 0;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+.topbar .wrapper {
+    max-width: 1366px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.topbar .left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.left img {
+    width: 150px; /* Görünür ve okunabilir bir boyut */
+    height: 50px; /* Orantılı yükseklik */
+    object-fit: contain; /* Orantılı görünüm */
+}
+
+.social-icons i {
+    margin: 0 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.topbar .center {
+    display: flex;
+    gap: 20px;
+}
+
+.topbar .center a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.topbar .center a:hover {
+    color: #00c4cc;
+}
+
+.topbar .right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.topbar .right button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.topbar .right .sign-in {
+    background-color: #fff;
+    color: #1a2a44;
+}
+
+.topbar .right .sign-in:hover {
+    background-color: #f0f0f0;
+}
+
+.topbar .right .sign-up {
+    background-color: #00c4cc;
+    color: #fff;
+}
+
+.topbar .right .sign-up:hover {
+    background-color: #00b3b9;
+}
+
+.topbar .right .book-appointment {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.topbar .right .book-appointment:hover {
+    background-color: #218838;
+}
+
+.topbar .right img {
+    height: 30px;
+    border-radius: 50%;
+}
+
+.searchEngine {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 25px;
+    padding: 5px 10px;
+}
+
+.searchEngine input {
+    border: none;
+    outline: none;
+    padding: 5px;
+    border-radius: 25px;
+}
+
+.searchEngine i {
+    color: #1a2a44;
+    cursor: pointer;
+}
+
+/* Modal Stilleri */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+}
+
+.close:hover {
+    color: #333;
+}
+
+.modal-content h2 {
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.modal-content button {
+    background-color: #1a2a44;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+.modal-content button:hover {
+    background-color: #152038;
+}
+
+/* Dashboard Stilleri */
+.dashboard-container {
+    font-family: 'Josefin Sans', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f8ff;
+    text-align: center;
+}
+
+.dashboard-container h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.dashboard-container p {
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.dashboard-container button {
+    background-color: #1a2a44;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.dashboard-container button:hover {
+    background-color: #152038;
+}
+
+/* Register Stilleri */
+.register-container {
+    font-family: 'Josefin Sans', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f8ff;
+    text-align: center;
+}
+
+.register-container h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.register-container .message {
+    margin-bottom: 20px;
+    color: #28a745;
+}
+
+.register-container form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.register-container p {
+    margin-top: 15px;
+    color: #666;
+}
+
+.register-container p a {
+    color: #28a745;
+    text-decoration: none;
+}
+
+.register-container p a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Tasarım */
+@media (max-width: 768px) {
+    .topbar .wrapper {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .topbar .center {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .topbar .right {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .searchEngine {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .left img {
+        width: 120px; /* Mobil cihazlarda daha küçük */
+        height: 40px;
+    }
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - HEALTH VOYAGE</title>
+    <link rel="stylesheet" href="../public/css/topbar.css">
+    <link rel="stylesheet" href="../public/css/services.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+</head>
+<body>
+    <div class="topbar">
+        <div class="topbar target">
+            <div class="wrapper">
+                <div class="left">
+                    <img src="../public/img/logo_tasarım.png" alt="Health Voyage">
+                    <div class="social-icons">
+                        <i class="fab fa-facebook-f"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-pinterest-p"></i>
+                    </div>
+                </div>
+                <div class="center">
+                    <a href="../index.html">HOME</a>
+                    <a href="about.html">ABOUT</a>
+                    <a href="services.html">SERVICES</a>
+                    <a href="contact_us.html">CONTACT US</a>
+                </div>
+                <div class="right">
+                    <button class="sign-in" onclick="openLoginModal()">Sign In</button>
+                    <a href="register.html"><button class="sign-up">Sign Up</button></a>
+                    <a href="dashboard.html"><button class="book-appointment">Book Appointment</button></a>
+                    <span>
+                        <img src="../public/img/logo1.png" alt="Profile">
+                    </span>
+                    <div class="searchEngine" id="searchEngine">
+                        <input type="text" placeholder="...">
+                        <i class="fas fa-search" id="searchIcon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLoginModal()">×</span>
+            <h2>Giriş Yap</h2>
+            <form>
+                <div class="form-group">
+                    <label for="identity_number">Kimlik Numarası</label>
+                    <input type="text" id="identity_number" name="identity_number" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Şifre</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit">Giriş Yap</button>
+            </form>
+        </div>
+    </div>
+
+    <section class="services-section">
+        <div class="wrapper">
+            <h1>Our Services</h1>
+            <div class="services-list">
+                <div class="service-card">
+                    <img src="../public/img/dental_checkup.jpeg" alt="Dental Checkup">
+                    <h3>Dental Checkup</h3>
+                    <p>Regular dental checkups to maintain your oral health and prevent issues.</p>
+                    <a href="dashboard.html" class="service-btn">Book Now</a>
+                </div>
+                <div class="service-card">
+                    <img src="../public/img/dişr.jpeg" alt="Teeth Whitening">
+                    <h3>Teeth Whitening</h3>
+                    <p>Professional whitening services for a brighter, more confident smile.</p>
+                    <a href="dashboard.html" class="service-btn">Book Now</a>
+                </div>
+                <div class="service-card">
+                    <img src="../public/img/dişlik.jpeg" alt="Orthodontics">
+                    <h3>Orthodontics</h3>
+                    <p>Braces and aligners to straighten your teeth and improve your bite.</p>
+                    <a href="dashboard.html" class="service-btn">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="wrapper">
+            <div class="footer-section newsletter">
+                <h3>Stay Tuned With Our Newsletter</h3>
+                <div class="newsletter-input">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit">Submit</button>
+                </div>
+            </div>
+            <div class="footer-section about">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact_us.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section services">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Terms</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3>Talk To Us</h3>
+                <ul>
+                    <li><a href="tel:+902422422424">+90242 242 2424</a></li>
+                    <li><a href="mailto:yourdentist@gmail.com">yourdentist@gmail.com</a></li>
+                    <li>ANTALYA, TURKEY</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../public/js/login.js"></script>
+</body>
+</html>
